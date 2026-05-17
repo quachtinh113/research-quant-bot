@@ -1,0 +1,103 @@
+{
+  "timestamp": "2026-05-09T10:00:00Z",
+  "session": "LONDON",
+  "macro_context": {
+    "macro_regime": "USD_WEAK_RISK_OFF",
+    "dxy_bias": "SELL",
+    "us10y_bias": "NEUTRAL",
+    "gold_macro_bias": "BUY",
+    "forex_macro_bias": "BUY",
+    "btc_macro_bias": "CAUTION",
+    "risk_level": "REDUCED_SIZE",
+    "high_impact_news": false,
+    "summary": "USD weak, Risk Off environment. Safe haven flow to Gold."
+  },
+  "decisions": [
+    {
+      "symbol": "XAUUSD",
+      "macro_bias": "BUY",
+      "w1_bias": "BUY",
+      "d1_bias": "BUY_PULLBACK",
+      "h1_regime": "TREND_MODE",
+      "m15_condition": "WAIT",
+      "final_bias": "BUY_PULLBACK",
+      "confidence_score": 85,
+      "bot_v9_permission": "ALLOW_BUY_ONLY",
+      "manual_plan": {
+        "bias": "BUY_PULLBACK",
+        "entry_zone": "Support zone",
+        "invalid_zone": "Break below 2300",
+        "entry_trigger": "M15 Bullish Divergence",
+        "stop_loss_logic": "Below swing low",
+        "take_profit_logic": "Next Resistance",
+        "dca_permission": "MAX_1_LAYER",
+        "do_not_trade_if": []
+      },
+      "risk_mode": "NORMAL",
+      "dca_permission": "MAX_1_LAYER",
+      "invalid_if": "H1 Trendline breaks",
+      "no_trade_if": [],
+      "final_decision": "WAIT_CONFIRMATION"
+    },
+    {
+      "symbol": "EURUSD",
+      "macro_bias": "BUY",
+      "w1_bias": "CONFLICT",
+      "d1_bias": "NEUTRAL",
+      "h1_regime": "RANGE_OR_NO_TRADE",
+      "m15_condition": "RANGE",
+      "final_bias": "NO_TRADE",
+      "confidence_score": 0,
+      "bot_v9_permission": "NO_TRADE",
+      "manual_plan": {
+        "bias": "NO_TRADE",
+        "dca_permission": "NONE",
+        "do_not_trade_if": ["PRICE_IN_MIDDLE_OF_RANGE", "W1_D1_CONFLICT"]
+      },
+      "risk_mode": "BLOCKED",
+      "dca_permission": "BLOCKED",
+      "no_trade_if": ["PRICE_IN_MIDDLE_OF_RANGE", "W1_D1_CONFLICT"],
+      "final_decision": "NO_TRADE"
+    },
+    {
+      "symbol": "USDJPY",
+      "macro_bias": "SELL",
+      "w1_bias": "SELL",
+      "d1_bias": "SELL",
+      "h1_regime": "TREND_MODE",
+      "m15_condition": "M15 Sell Signal",
+      "final_bias": "SELL",
+      "confidence_score": 75,
+      "bot_v9_permission": "REDUCE_SIZE",
+      "manual_plan": {
+        "bias": "SELL",
+        "dca_permission": "NONE",
+        "do_not_trade_if": []
+      },
+      "risk_mode": "REDUCED_SIZE",
+      "dca_permission": "NONE",
+      "no_trade_if": [],
+      "final_decision": "REDUCE_SIZE"
+    },
+    {
+      "symbol": "BTCUSD",
+      "macro_bias": "CAUTION",
+      "w1_bias": "BUY",
+      "d1_bias": "SELL_RETEST_ONLY",
+      "h1_regime": "VOLATILITY_SPIKE",
+      "m15_condition": "SPIKE",
+      "final_bias": "CAUTION",
+      "confidence_score": 40,
+      "bot_v9_permission": "WAIT_CONFIRMATION",
+      "manual_plan": {
+        "bias": "CAUTION",
+        "dca_permission": "NONE",
+        "do_not_trade_if": ["ATR_SPIKE"]
+      },
+      "risk_mode": "HIGH_RISK",
+      "dca_permission": "BLOCKED",
+      "no_trade_if": ["ATR_SPIKE", "RISK_ENGINE_BLOCKED"],
+      "final_decision": "WAIT_CONFIRMATION"
+    }
+  ]
+}

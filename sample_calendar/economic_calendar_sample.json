@@ -1,0 +1,34 @@
+[
+    {
+        "event_name": "Core CPI m/m",
+        "currency": "USD",
+        "timestamp": "2026-05-10T12:30:00Z",
+        "impact": "HIGH_IMPACT",
+        "forecast": "0.3%",
+        "previous": "0.4%",
+        "source": "FXStreet"
+    },
+    {
+        "event_name": "Interest Rate Decision",
+        "currency": "JPY",
+        "timestamp": "2026-05-10T03:00:00Z",
+        "impact": "HIGH_IMPACT",
+        "forecast": "0.1%",
+        "previous": "0.1%",
+        "source": "FXStreet"
+    },
+    {
+        "event_name": "ECB President Lagarde Speech",
+        "currency": "EUR",
+        "timestamp": "2026-05-10T14:00:00Z",
+        "impact": "MEDIUM_IMPACT",
+        "source": "FXStreet"
+    },
+    {
+        "event_name": "BOE Gov Bailey Speaks",
+        "currency": "GBP",
+        "timestamp": "2026-05-10T15:00:00Z",
+        "impact": "MEDIUM_IMPACT",
+        "source": "FXStreet"
+    }
+]

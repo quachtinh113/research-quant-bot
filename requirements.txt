@@ -1,0 +1,8 @@
+pydantic
+streamlit
+pytest
+MetaTrader5
+pandas
+fastapi
+uvicorn
+httpx

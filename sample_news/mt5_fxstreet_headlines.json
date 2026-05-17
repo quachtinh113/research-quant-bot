@@ -1,0 +1,44 @@
+[
+    {
+        "headline": "Forecasting the upcoming week: US Dollar weakens ahead of key US CPI data and Fed speeches",
+        "timestamp": "2026-05-10T10:00:00Z",
+        "source": "FXStreet",
+        "category": "Macro"
+    },
+    {
+        "headline": "SEC Chair Paul Atkins pushes for tailored crypto rules for on-chain markets",
+        "timestamp": "2026-05-10T11:00:00Z",
+        "source": "Reuters",
+        "category": "Crypto"
+    },
+    {
+        "headline": "Gold swells as Middle East peace hopes hit the US Dollar",
+        "timestamp": "2026-05-10T12:00:00Z",
+        "source": "Bloomberg",
+        "category": "Commodities"
+    },
+    {
+        "headline": "USD/JPY slides toward 156.60 as safe-haven Yen gains on Middle East tensions",
+        "timestamp": "2026-05-10T13:00:00Z",
+        "source": "FXStreet",
+        "category": "Forex"
+    },
+    {
+        "headline": "WTI declines as US-Iran deal hopes and Hormuz outlook weigh on oil",
+        "timestamp": "2026-05-10T14:00:00Z",
+        "source": "Bloomberg",
+        "category": "Energy"
+    },
+    {
+        "headline": "United States CFTC Gold NC Net Positions climbed",
+        "timestamp": "2026-05-10T15:00:00Z",
+        "source": "Reuters",
+        "category": "Positioning"
+    },
+    {
+        "headline": "Ethereum Price Forecast: ETH recovers $2,300 despite sustained whale selling pressure",
+        "timestamp": "2026-05-10T16:00:00Z",
+        "source": "FXStreet",
+        "category": "Crypto"
+    }
+]

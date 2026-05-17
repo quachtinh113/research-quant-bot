@@ -1,0 +1,200 @@
+{
+  "timestamp": "2026-05-09T10:00:00Z",
+  "session": "LONDON",
+  "macro_context": {
+    "macro_regime": "USD_WEAK_RISK_OFF",
+    "dxy_bias": "SELL",
+    "us10y_bias": "NEUTRAL",
+    "gold_macro_bias": "BUY",
+    "forex_macro_bias": "BUY",
+    "btc_macro_bias": "CAUTION",
+    "risk_level": "REDUCED_SIZE",
+    "high_impact_news": false,
+    "summary": "USD weak, Risk Off environment. Safe haven flow to Gold."
+  },
+  "macro_advisory_context": {
+    "macro_risk_level": "REDUCED_SIZE",
+    "macro_summary": "News: Detected 5 HIGH, 2 MEDIUM, and 0 LOW impact headlines. | Calendar: Economic calendar is clear of high-impact events in the immediate window.",
+    "news_risk": "REDUCED_SIZE",
+    "calendar_risk": "NORMAL",
+    "combined_reason_codes": [
+      "HIGH_IMPACT_NEWS_SOON"
+    ],
+    "affected_assets": [
+      "BTCUSD",
+      "EURUSD",
+      "GBPUSD",
+      "US100",
+      "US30",
+      "US500",
+      "USDCHF",
+      "USDJPY",
+      "XAUUSD"
+    ],
+    "top_news_headlines": [
+      "Forecasting the upcoming week: US Dollar weakens ahead of key US CPI data and Fed speeches",
+      "SEC Chair Paul Atkins pushes for tailored crypto rules for on-chain markets",
+      "Gold swells as Middle East peace hopes hit the US Dollar",
+      "USD/JPY slides toward 156.60 as safe-haven Yen gains on Middle East tensions",
+      "WTI declines as US-Iran deal hopes and Hormuz outlook weigh on oil"
+    ],
+    "detected_topics": [
+      "BTC",
+      "CFTC_POSITIONING",
+      "CPI",
+      "CRYPTO",
+      "CRYPTO_REGULATION",
+      "DXY",
+      "FED",
+      "GEOPOLITICAL_RISK",
+      "GOLD",
+      "HORMUZ",
+      "JPY_SAFE_HAVEN",
+      "OIL",
+      "WAR"
+    ],
+    "upcoming_high_impact_events": [
+      {
+        "event_name": "Core CPI m/m",
+        "currency": "USD",
+        "timestamp": "2026-05-10T12:30:00Z",
+        "impact": "HIGH_IMPACT",
+        "forecast": "0.3%",
+        "previous": "0.4%",
+        "actual": null,
+        "source": "FXStreet"
+      },
+      {
+        "event_name": "Interest Rate Decision",
+        "currency": "JPY",
+        "timestamp": "2026-05-10T03:00:00Z",
+        "impact": "HIGH_IMPACT",
+        "forecast": "0.1%",
+        "previous": "0.1%",
+        "actual": null,
+        "source": "FXStreet"
+      }
+    ],
+    "bot_v9_advisory": "REDUCE_SIZE: High-impact macro catalyst detected.",
+    "manual_trading_advisory": "Reduced size recommended due to macro data.",
+    "final_macro_state": "REDUCE_SIZE"
+  },
+  "ai_macro_advisory": null,
+  "decisions": [
+    {
+      "symbol": "XAUUSD",
+      "macro_bias": "BUY",
+      "w1_bias": "BUY",
+      "d1_bias": "BUY_PULLBACK",
+      "h1_regime": "TREND_MODE",
+      "m15_condition": "WAIT",
+      "final_bias": "BUY_PULLBACK",
+      "confidence_score": 85,
+      "bot_v9_permission": "ALLOW_BUY_ONLY",
+      "manual_plan": {
+        "bias": "BUY_PULLBACK",
+        "entry_zone": "Support zone",
+        "invalid_zone": "Break below 2300",
+        "entry_trigger": "M15 Bullish Divergence",
+        "stop_loss_logic": "Below swing low",
+        "take_profit_logic": "Next Resistance",
+        "dca_permission": "MAX_1_LAYER",
+        "do_not_trade_if": []
+      },
+      "risk_mode": "NORMAL",
+      "dca_permission": "MAX_1_LAYER",
+      "invalid_if": "H1 Trendline breaks",
+      "no_trade_if": [],
+      "final_decision": "WAIT_CONFIRMATION"
+    },
+    {
+      "symbol": "EURUSD",
+      "macro_bias": "BUY",
+      "w1_bias": "CONFLICT",
+      "d1_bias": "NEUTRAL",
+      "h1_regime": "RANGE_OR_NO_TRADE",
+      "m15_condition": "RANGE",
+      "final_bias": "NO_TRADE",
+      "confidence_score": 0,
+      "bot_v9_permission": "NO_TRADE",
+      "manual_plan": {
+        "bias": "NO_TRADE",
+        "entry_zone": null,
+        "invalid_zone": null,
+        "entry_trigger": null,
+        "stop_loss_logic": null,
+        "take_profit_logic": null,
+        "dca_permission": "NONE",
+        "do_not_trade_if": [
+          "PRICE_IN_MIDDLE_OF_RANGE",
+          "W1_D1_CONFLICT"
+        ]
+      },
+      "risk_mode": "BLOCKED",
+      "dca_permission": "BLOCKED",
+      "invalid_if": null,
+      "no_trade_if": [
+        "PRICE_IN_MIDDLE_OF_RANGE",
+        "W1_D1_CONFLICT"
+      ],
+      "final_decision": "NO_TRADE"
+    },
+    {
+      "symbol": "USDJPY",
+      "macro_bias": "SELL",
+      "w1_bias": "SELL",
+      "d1_bias": "SELL",
+      "h1_regime": "TREND_MODE",
+      "m15_condition": "M15 Sell Signal",
+      "final_bias": "SELL",
+      "confidence_score": 75,
+      "bot_v9_permission": "REDUCE_SIZE",
+      "manual_plan": {
+        "bias": "SELL",
+        "entry_zone": null,
+        "invalid_zone": null,
+        "entry_trigger": null,
+        "stop_loss_logic": null,
+        "take_profit_logic": null,
+        "dca_permission": "NONE",
+        "do_not_trade_if": []
+      },
+      "risk_mode": "REDUCED_SIZE",
+      "dca_permission": "NONE",
+      "invalid_if": null,
+      "no_trade_if": [],
+      "final_decision": "REDUCE_SIZE"
+    },
+    {
+      "symbol": "BTCUSD",
+      "macro_bias": "CAUTION",
+      "w1_bias": "BUY",
+      "d1_bias": "SELL_RETEST_ONLY",
+      "h1_regime": "VOLATILITY_SPIKE",
+      "m15_condition": "SPIKE",
+      "final_bias": "CAUTION",
+      "confidence_score": 40,
+      "bot_v9_permission": "WAIT_CONFIRMATION",
+      "manual_plan": {
+        "bias": "CAUTION",
+        "entry_zone": null,
+        "invalid_zone": null,
+        "entry_trigger": null,
+        "stop_loss_logic": null,
+        "take_profit_logic": null,
+        "dca_permission": "NONE",
+        "do_not_trade_if": [
+          "ATR_SPIKE"
+        ]
+      },
+      "risk_mode": "HIGH_RISK",
+      "dca_permission": "BLOCKED",
+      "invalid_if": null,
+      "no_trade_if": [
+        "ATR_SPIKE",
+        "RISK_ENGINE_BLOCKED"
+      ],
+      "final_decision": "WAIT_CONFIRMATION"
+    }
+  ]
+}
